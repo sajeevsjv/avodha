@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h1>js functions</h1>
+
+    <script>
+        // named function
+        function sample() {
+            console.log("its a named function")
+        }
+        sample();
+
+        //anonymous function
+        const a = function () {
+            console.log("its an anonymous function");
+        }
+        a();
+
+        // arrow function
+        const b = ()=>{
+            console.log("its an arrow function")
+        }
+
+        // function with params and return
+        function paramFun(j,k){
+            console.log("param1 :",j)
+            console.log("param2 :",k)
+            return j+k;
+        }
+        console.log(paramFun(8,8))
+
+        // callback function
+        function callback(fun1,y){
+            fun1()
+            console.log("value of y :",y)
+        }
+       
+        callback(()=>{
+            console.log("passing arfun to callback")
+        },100);
+
+
+    </script>
+
+</body>
+
+</html>

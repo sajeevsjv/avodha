@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    <button id="btn" style="padding: 10px;margin: 10px; background-color: aqua; cursor: pointer;">event button</button>
+    <p></p>
+
+    <script>
+        const btn = document.getElementById("btn");
+
+        btn.addEventListener("click",()=>{
+            document.querySelector("p").innerHTML ="you clicked here"
+        })
+
+        btn.addEventListener("mouseleave",()=>{
+            document.querySelector("p").innerHTML ="you mouse leaved"
+        })
+        btn.addEventListener("mouseenter",()=>{
+            document.querySelector("p").innerHTML ="you mouse enterd"
+        })
+        // btn.addEventListener("",(e)=>{
+        //     document.querySelector("p").innerHTML ="you pressed key " + e.key.toUpperCase();
+        // })
+
+        
+        btn.addEventListener("keydown",(e)=>{
+            document.querySelector("p").innerHTML ="you pressed key " + e.key.toUpperCase();
+        })
+
+
+
+        
+    </script>
+    
+</body>
+</html>
